@@ -92,8 +92,6 @@ python prepare_data.py feature \
 
 ## Training
 
-Run end-to-end training with `train.py`.
-
 ```bash
 python train.py \
   --features "$AQA_DIR/features" \
@@ -104,11 +102,7 @@ python train.py \
   --output "$AQA_DIR/checkpoints/skr.pt"
 ```
 
-- See `aqa_mesh/config.py` for all available recipes (`--recipe`).
-
-## Inference and Evaluation
-
-Run action quality scoring and comparative feedback generation with `inference.py`.
+## Inference
 
 ```bash
 python inference.py \
@@ -119,10 +113,6 @@ python inference.py \
   --qwen-model Qwen/Qwen2.5-VL-7B-Instruct \
   --output-dir "$AQA_DIR/outputs"
 ```
-
-- Pass `--test-scores` for scoring only, `--test-comparisons` for comparative feedback only, or both together.
-- Metrics (Spearman's ρ, Relative ℓ₂, BLEU, ROUGE, and METEOR) are computed automatically when ground-truth labels are provided.
-- Use `--keypoint-noise` and `--mesh-noise` for inference-time noise robustness evaluation, and `--first-sentence` to trim generated feedback to one sentence.
 
 ## Citation
 
