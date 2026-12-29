@@ -29,6 +29,21 @@ For video, 3D pose, and 3D mesh preprocessing, install the additional packages b
 python -m pip install torchvision==0.23.0 decord einops timm opencv-python trimesh
 ```
 
+## Datasets
+
+Experiments in the paper are conducted on three datasets:
+
+- **ADR (Action Difference Reasoning, built on [Ego-Exo4D](https://ego-exo4d-data.org/))**: Covers basketball, soccer, and rock climbing. All annotations are consolidated in [`annotations/adr_dataset.json`](annotations/adr_dataset.json) (436 takes with averaged expert scores and commentary under `videos`, and 4,673 paired action-difference descriptions under `pairs`, with no predefined train/test split). Every video identifier (`name`, `video_0_name`, `video_1_name`) corresponds directly to the official Ego-Exo4D `take_name` (e.g., `iiith_soccer_051_2`, `sfu_basketball012_8`, `uniandes_bouldering_029_52`). Download the corresponding exocentric videos from Ego-Exo4D as `$AQA_DIR/videos/<take_name>.mp4` and create your own train/test split.
+- **T3SeT**: Table tennis action quality assessment benchmark.
+- **FitnessAQA**: Gym fitness action quality assessment benchmark.
+
+Expected manifest schemas for training and evaluation (see `aqa_mesh/manifests.py`):
+
+- `comments.json`: `[{"name", "comment"}]`
+- `pairs.json`: `[{"name_0", "score_0", "name_1", "score_1"}]`
+- `comparisons.json` / `test_comparisons.json`: `[{"video_0_name", "video_1_name", "gd_text"}]`
+- `test.json`: `[{"name", "score"}]`
+
 ## Data Preparation
 
 Set `AQA_DIR` to your local data directory.
