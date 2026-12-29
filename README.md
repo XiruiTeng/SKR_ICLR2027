@@ -2,7 +2,7 @@
 
 Official code for [_Structured Kinematic Routing for Unified Action Difference Reasoning_](https://arxiv.org/pdf/2612.38162)
 
-**Xirui Teng, Ziqing Chang, Tianyu Luan, Kang Dang, Hongxing Wang, Jingjing Meng, Junsong Yuan, Nan Xi**
+**Xirui Teng, Ziqing Chang, Tianyu Luan, Kang Dang, Hongxing Wang, Jingjing Meng, Junsong Yuan, Nan Xi<sup>*</sup>**
 
 [![arXiv](https://img.shields.io/badge/arXiv-2612.38162-b31b1b.svg)](https://arxiv.org/pdf/2612.38162)
 
