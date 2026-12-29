@@ -1,8 +1,10 @@
 # [ICLR 2027] Structured Kinematic Routing for Unified Action Difference Reasoning
 
-Official code for _Structured Kinematic Routing for Unified Action Difference Reasoning_
+Official code for [_Structured Kinematic Routing for Unified Action Difference Reasoning_](https://arxiv.org/pdf/2612.38162)
 
 **Xirui Teng, Ziqing Chang, Tianyu Luan, Kang Dang, Hongxing Wang, Jingjing Meng, Junsong Yuan, Nan Xi**
+
+[![arXiv](https://img.shields.io/badge/arXiv-2612.38162-b31b1b.svg)](https://arxiv.org/pdf/2612.38162)
 
 ## Environment
 
@@ -106,3 +108,20 @@ python inference.py \
 - Pass `--test-scores` for scoring only, `--test-comparisons` for comparative feedback only, or both together.
 - Metrics (Spearman's ρ, Relative ℓ₂, BLEU, ROUGE, and METEOR) are computed automatically when ground-truth labels are provided.
 - Use `--keypoint-noise` and `--mesh-noise` for inference-time noise robustness evaluation, and `--first-sentence` to trim generated feedback to one sentence.
+
+## Citation
+
+If you find this work useful for your research, please consider citing:
+
+```bibtex
+@inproceedings{teng2027structured,
+  title={Structured Kinematic Routing for Unified Action Difference Reasoning},
+  author={Teng, Xirui and Chang, Ziqing and Luan, Tianyu and Dang, Kang and Wang, Hongxing and Meng, Jingjing and Yuan, Junsong and Xi, Nan},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2027},
+  eprint={2612.38162},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV},
+  url={https://arxiv.org/abs/2612.38162}
+}
+```
